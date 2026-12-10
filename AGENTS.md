@@ -46,6 +46,7 @@ or release automation.
 
 ## Tracked Files Overview
 
+- `.versionrc.cjs`: Changelog headings and release settings.
 - `.github/workflows/docs.yml`: Zensical Pages build and deployment.
 - `.gitignore`: local dependency and cache exclusions.
 - `.husky/commit-msg`: commitlint hook.
